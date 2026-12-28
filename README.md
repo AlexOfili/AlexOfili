@@ -14,6 +14,8 @@ Turns requests like "dinner under £6" into a basket of in-stock products, and c
 
 **[▶ Try the live demo](https://alexofili.github.io/smart-shopping-assistant/)** *(may take a minute to wake)*
 
+<img src="https://raw.githubusercontent.com/AlexOfili/smart-shopping-assistant/main/screenshot.png" alt="Smart Shopping Assistant showing the basket beside the product grid" width="520">
+
 ### 📡 [Trolley Telemetry](https://github.com/AlexOfili/trolley-telemetry)
 A simulated smart-trolley fleet with a live API, navigation maths and low-battery alerts.
 
