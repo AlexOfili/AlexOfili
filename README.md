@@ -17,7 +17,6 @@ Turns requests like "dinner under £6" into a basket of in-stock products, and c
 ### 📡 [Trolley Telemetry](https://github.com/AlexOfili/trolley-telemetry)
 A simulated smart-trolley fleet with a live API, navigation maths and low-battery alerts.
 
-**[▶ Open the live dashboard](https://trolley-telemetry.onrender.com/dashboard)**
 
 ### 📈 [Footfall Analysis](https://github.com/AlexOfili/footfall-analysis)
 Regression on store data: adding day of week to temperature raised R² from 0.48 to 0.80.
